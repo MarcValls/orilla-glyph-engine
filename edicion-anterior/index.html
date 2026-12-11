@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explora el observatorio y descubre qué queda de una señal cuando debe cambiar de soporte.">
+<title>El observatorio · La señal que queda</title>
+<link rel="stylesheet" href="juego.css">
+<script defer src="escena.js"></script>
+<script defer src="relatos.js"></script>
+<script defer src="juego.js"></script>
+</head>
+<body>
+<main id="world" aria-label="Observatorio">
+<canvas id="view" aria-label="Paisaje del observatorio en caracteres y estaciones de retransmisión"></canvas>
+<header><span>OBS /</span><strong>El observatorio</strong><nav aria-label="Herramientas"><button id="map" type="button">Plano</button><button id="log" type="button">Cuaderno</button></nav></header>
+<div id="hud" hidden>
+  <div id="mission" role="status"></div>
+  <div id="route" aria-label="Hallazgos"></div>
+</div>
+<section id="cover">
+<div class="intro">
+<p class="type">ESTACIÓN DE RELEVO / OBS-0</p>
+<h1 aria-label="La señal que queda"><canvas id="title" width="950" height="230" aria-hidden="true"></canvas></h1>
+<p>A las 03:17 el observatorio oyó una orden. Cuando llegó el amanecer, la compuerta seguía abierta. Recorre la orilla y decide qué historia vas a dejarle al siguiente turno.</p>
+<button type="button" class="accent" id="start">Entrar al observatorio <span aria-hidden="true">↵</span></button>
+</div>
+</section>
+<div id="bottom" hidden>
+<button type="button" id="enter">Examinar <kbd>↵</kbd></button>
+<div class="controls"><button id="left" aria-label="Girar a la izquierda">‹</button><button id="forward" aria-label="Avanzar">↑</button><button id="back" aria-label="Retroceder">↓</button><button id="right" aria-label="Girar a la derecha">›</button></div>
+<span class="keys">W A S D · moverse <b>·</b> arrastrar · mirar <b>·</b> espacio · orientarse <b>·</b> Ñ · plano <b>·</b> O · cuaderno</span>
+</div>
+<dialog id="panel" aria-labelledby="heading"><article>
+<div class="bar"><span id="tag" class="type"></span><button type="button" id="close" aria-label="Cerrar">×</button></div>
+<h2 id="heading"></h2>
+<p id="story"></p>
+<div id="content"></div>
+</article></dialog>
+</main>
+</body>
+</html>
